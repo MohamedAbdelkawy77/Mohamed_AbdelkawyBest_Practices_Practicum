@@ -1,0 +1,5 @@
+{% comment %} Team section contains rich text + team module {% endcomment %}
+{% widget_block "team_section" label="Team Section" %}
+  {{ widget_data.rich_text|raw }}
+  {% module "team" path="modules/team/team.module" label="Team Module" %}
+{% endwidget_block %}

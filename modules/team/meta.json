@@ -1,0 +1,26 @@
+{
+  "label": "Team Module",
+  "description": "Displays team members with images and roles.",
+  "is_available_for_new_content": true,
+  "fields": [
+    {
+      "name": "members",
+      "label": "Members",
+      "type": "group",
+      "help_text": "Add one or more team members",
+      "children": [
+        { "name": "name", "label": "Name", "type": "text" },
+        { "name": "role", "label": "Role", "type": "text" },
+        { "name": "photo", "label": "Photo", "type": "image" }
+      ]
+    },
+    {
+      "name": "styles",
+      "label": "Style Settings",
+      "type": "group",
+      "children": [
+        { "name": "card_border", "label": "Card border (px)", "type": "number", "default": 1 }
+      ]
+    }
+  ]
+}

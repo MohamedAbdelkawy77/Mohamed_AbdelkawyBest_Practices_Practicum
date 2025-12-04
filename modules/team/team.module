@@ -1,0 +1,27 @@
+{% require_css('modules/team/team.css') %}
+{% set uid = unique_id('team-') %}
+<style>
+  /* Generated CSS per instance from module field */
+  #{{ uid }} .team-card { border-width: {{ module.card_border }}px; border-style: solid; border-color: #e6e6e6; }
+</style>
+
+<div id="{{ uid }}" class="team-module" role="list">
+  {% if module.members and module.members|length > 0 %}
+    <div class="team-grid">
+      {% for member in module.members %}
+        <article class="team-card" role="listitem">
+          {% if member.photo %}
+            <img src="{{ member.photo|resize_image_url(width=400) }}"
+                 alt="{{ member.photo.alt_text or member.name }}"
+                 width="400" height="{{ (400 * 0.75)|int }}"
+                 loading="lazy" />
+          {% endif %}
+          <h3>{{ member.name }}</h3>
+          <p>{{ member.role }}</p>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <p>Add members to this module in the editor.</p>
+  {% endif %}
+</div>

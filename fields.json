@@ -1,0 +1,23 @@
+{
+  "global": [
+    {
+      "name": "colors",
+      "label": "Theme Colors",
+      "type": "group",
+      "children": [
+        { "name": "primary", "label": "Primary", "type": "color", "use_brand": "primary" },
+        { "name": "secondary", "label": "Secondary", "type": "color", "use_brand": "secondary" },
+        { "name": "accent", "label": "Accent", "type": "color", "use_brand": "tertiary" }
+      ]
+    },
+    {
+      "name": "header_footer",
+      "label": "Header & Footer",
+      "type": "group",
+      "children": [
+        { "name": "header_bg", "label": "Header Background Color", "type": "color", "use_brand": "primary" },
+        { "name": "footer_bg", "label": "Footer Background Color", "type": "color", "use_brand": "secondary" }
+      ]
+    }
+  ]
+}

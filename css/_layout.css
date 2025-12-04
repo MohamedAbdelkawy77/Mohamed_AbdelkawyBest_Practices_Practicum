@@ -1,0 +1,5 @@
+/* layout.css — reset + layout basics */
+*{box-sizing:border-box}
+html,body{height:100%}
+.container{width:90%;max-width:1200px;margin:0 auto;padding:1rem}
+.row{display:flex;flex-wrap:wrap;gap:1rem}
